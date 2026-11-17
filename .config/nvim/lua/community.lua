@@ -5,6 +5,7 @@
 ---@type LazySpec
 return {
   "AstroNvim/astrocommunity",
+  { import = "astrocommunity.recipes.ai" },
   { import = "astrocommunity.ai.opencode-nvim" },
   -- { import = "astrocommunity.ai.claudecode-nvim" },
   { import = "astrocommunity.test.neotest" },
