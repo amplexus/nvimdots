@@ -5,9 +5,9 @@
 ---@type LazySpec
 return {
   "AstroNvim/astrocommunity",
-  { import = "astrocommunity.recipes.ai" },
+  -- { import = "astrocommunity.recipes.ai" }, -- configures <Tab> as autocomplete acceptance - dont need this
   { import = "astrocommunity.ai.opencode-nvim" },
-  -- { import = "astrocommunity.ai.claudecode-nvim" },
+  -- { import = "astrocommunity.ai.claudecode-nvim" }, - don't need this since i'm using opencode
   { import = "astrocommunity.test.neotest" },
   { import = "astrocommunity.test.nvim-coverage" },
   { import = "astrocommunity.pack.lua" },
@@ -64,8 +64,10 @@ return {
   { import = "astrocommunity.test.neotest" }, -- https://github.com/nvim-neotest/neotest (js: jest and vitest)
   -- { import = "astrocommunity.test.nvim-coverage" }, -- https://github.com/andythigpen/nvim-coverage (js: jest only)
   { import = "astrocommunity.diagnostics.trouble-nvim" }, -- https://github.com/folke/trouble.nvim
-  { import = "astrocommunity.completion.blink-cmp" },
-  { import = "astrocommunity.completion.blink-copilot" },-- free tier
+  -- Turn the following two off if you are using local llms via llama.lua
+  { import = "astrocommunity.completion.blink-cmp" },  -- need this if i'm not using a local llm (see: llama.lua)
+  { import = "astrocommunity.completion.blink-copilot" },-- need this if i'm not using a local llm (free tier)
+
   -- { import = "astrocommunity.completion.supermaven-nvim" },-- free tier
   -- { import = "astrocommunity.completion.copilot-lua-cmp" }, -- free tier
   -- { import = "astrocommunity.completion.codeium-vim" }, -- free tier

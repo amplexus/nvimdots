@@ -1,3 +1,5 @@
+if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
+
 return {
   "saghen/blink.cmp",
   optional = true,
@@ -5,7 +7,7 @@ return {
     if not opts.keymap then
       opts.keymap = {}
     end
-    opts.keymap["<Tab>"] = {
+    opts.keymap["<A-Tab>"] = {
       "snippet_forward",
       function()
         if vim.g.ai_accept then
@@ -14,6 +16,6 @@ return {
       end,
       "fallback",
     }
-    opts.keymap["<S-Tab>"] = { "snippet_backward", "fallback" }
+    opts.keymap["<A-Up>"] = { "snippet_backward", "fallback" }
   end,
 }

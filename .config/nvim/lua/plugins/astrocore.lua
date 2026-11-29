@@ -48,6 +48,8 @@ return {
         -- configure global vim variables (vim.g)
         -- NOTE: `mapleader` and `maplocalleader` must be set in the AstroNvim opts or before `lazy.setup`
         -- This can be found in the `lua/lazy_setup.lua` file
+        -- copilot_proxy = "http://127.0.0.1:1234/v1",
+        -- overrideProxyUrl = "http://127.0.0.1:1234/api/v1"
       },
     },
     -- Mappings can be configured through AstroCore as well.
