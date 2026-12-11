@@ -1,7 +1,7 @@
 if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 -- Tab-autocomplete for coding works with:
---  `llama-server --fim-qwen-7b-default -ngl 99 --port 8012`
+--  `llama-server --fim-qwen-3b-default -ngl 99 --port 8012`
 -- Note that for this to work you need to disable the following in community.lua:
 --   { import = "astrocommunity.completion.blink-cmp" },
 --   { import = "astrocommunity.completion.blink-copilot" },
